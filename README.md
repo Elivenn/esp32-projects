@@ -1,0 +1,9 @@
+# ESP32 Projects
+
+Small ESP32 projects I'm building while learning electronics and trying out different sensors and modules.
+
+## Projects
+
+| # | Project | Components |
+| :-: | :--- | :--- |
+| 01 | [01-OLEDJoystickBall](./01-OLEDJoystickBall) | OLED, Joystick |
