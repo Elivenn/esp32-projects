@@ -7,3 +7,4 @@ Small ESP32 projects I'm building while learning electronics and trying out diff
 | # | Project | Components |
 | :-: | :--- | :--- |
 | 01 | [01-OLEDJoystickBall](./01-OLEDJoystickBall) | OLED, Joystick |
+| 02 | [02-RFIDDoorLock](./02-RFIDDoorLock) | RC522 RFID, OLED, Servo |
