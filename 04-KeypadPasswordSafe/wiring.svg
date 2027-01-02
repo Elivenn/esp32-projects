@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 445" width="840" height="445" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="840" height="445" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="420" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">04 - Keypad Password Safe | Wiring Diagram</text>
+  <text x="420" y="43" text-anchor="middle" font-size="11" fill="#64748b">DOIT ESP32 DevKit V1 + 4x4 Keypad + 0.96" OLED + MG90S Servo + Buzzer</text>
+  <rect x="335" y="58" width="150" height="318" rx="8" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <rect x="367" y="72" width="86" height="82" rx="4" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="410" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">ESP-WROOM-32</text>
+  <text x="410" y="122" text-anchor="middle" font-size="8.5" fill="#475569">DOIT DevKit V1</text>
+  <text x="410" y="136" text-anchor="middle" font-size="8" fill="#64748b">30-Pin (3.3V)</text>
+  <rect x="392" y="364" width="36" height="16" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="1.2"/>
+  <text x="410" y="375" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1e293b">USB</text>
+  <circle cx="341" cy="86" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="89.5" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">EN</text>
+  <circle cx="341" cy="105" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="108.5" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">VP</text>
+  <circle cx="341" cy="124" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="127.5" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">VN</text>
+  <circle cx="341" cy="143" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="146.5" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">D34</text>
+  <circle cx="341" cy="162" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="165.5" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">D35</text>
+  <circle cx="341" cy="181" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="184.5" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D32</text>
+  <circle cx="341" cy="200" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="203.5" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D33</text>
+  <circle cx="341" cy="219" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="222.5" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D25</text>
+  <circle cx="341" cy="238" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="241.5" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D26</text>
+  <circle cx="341" cy="257" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="260.5" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D27</text>
+  <circle cx="341" cy="276" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="279.5" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D14</text>
+  <circle cx="341" cy="295" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="298.5" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">D12</text>
+  <circle cx="341" cy="314" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="317.5" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D13</text>
+  <circle cx="341" cy="333" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="336.5" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">GND</text>
+  <circle cx="341" cy="352" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="349" y="355.5" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">VIN</text>
+  <circle cx="479" cy="86" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="89.5" text-anchor="end" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">D23</text>
+  <circle cx="479" cy="105" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="108.5" text-anchor="end" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D22</text>
+  <circle cx="479" cy="124" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="127.5" text-anchor="end" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">TX0</text>
+  <circle cx="479" cy="143" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="146.5" text-anchor="end" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">RX0</text>
+  <circle cx="479" cy="162" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="165.5" text-anchor="end" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D21</text>
+  <circle cx="479" cy="181" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="184.5" text-anchor="end" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D19</text>
+  <circle cx="479" cy="200" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="203.5" text-anchor="end" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D18</text>
+  <circle cx="479" cy="219" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="222.5" text-anchor="end" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">D5</text>
+  <circle cx="479" cy="238" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="241.5" text-anchor="end" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">TX2</text>
+  <circle cx="479" cy="257" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="260.5" text-anchor="end" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">D16</text>
+  <circle cx="479" cy="276" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="279.5" text-anchor="end" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">D4</text>
+  <circle cx="479" cy="295" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="298.5" text-anchor="end" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">D2</text>
+  <circle cx="479" cy="314" r="3.4" fill="#475569" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="317.5" text-anchor="end" font-size="9" font-weight="400" fill="#64748b" font-family="Consolas, monospace">D15</text>
+  <circle cx="479" cy="333" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="336.5" text-anchor="end" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">GND</text>
+  <circle cx="479" cy="352" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="471" y="355.5" text-anchor="end" font-size="9" font-weight="700" fill="#f8fafc" font-family="Consolas, monospace">3V3</text>
+  <rect x="38" y="102" width="178" height="250" rx="8" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <text x="113" y="120" text-anchor="middle" font-size="9.5" font-weight="700" fill="#f8fafc">4x4 Membrane Keypad</text>
+  <rect x="50" y="134" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="62" y="151" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">1</text>
+  <rect x="80" y="134" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="92" y="151" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">2</text>
+  <rect x="110" y="134" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="122" y="151" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">3</text>
+  <rect x="140" y="134" width="24" height="26" rx="4" fill="#dc2626" stroke="#94a3b8" stroke-width="1"/>
+  <text x="152" y="151" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">A</text>
+  <rect x="50" y="168" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="62" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">4</text>
+  <rect x="80" y="168" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="92" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">5</text>
+  <rect x="110" y="168" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="122" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">6</text>
+  <rect x="140" y="168" width="24" height="26" rx="4" fill="#dc2626" stroke="#94a3b8" stroke-width="1"/>
+  <text x="152" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">B</text>
+  <rect x="50" y="202" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="62" y="219" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">7</text>
+  <rect x="80" y="202" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="92" y="219" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">8</text>
+  <rect x="110" y="202" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="122" y="219" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">9</text>
+  <rect x="140" y="202" width="24" height="26" rx="4" fill="#dc2626" stroke="#94a3b8" stroke-width="1"/>
+  <text x="152" y="219" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">C</text>
+  <rect x="50" y="236" width="24" height="26" rx="4" fill="#dc2626" stroke="#94a3b8" stroke-width="1"/>
+  <text x="62" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">*</text>
+  <rect x="80" y="236" width="24" height="26" rx="4" fill="#2563eb" stroke="#94a3b8" stroke-width="1"/>
+  <text x="92" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">0</text>
+  <rect x="110" y="236" width="24" height="26" rx="4" fill="#dc2626" stroke="#94a3b8" stroke-width="1"/>
+  <text x="122" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">#</text>
+  <rect x="140" y="236" width="24" height="26" rx="4" fill="#dc2626" stroke="#94a3b8" stroke-width="1"/>
+  <text x="152" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="Consolas">D</text>
+  <text x="108" y="294" text-anchor="middle" font-size="7.8" fill="#94a3b8">No VCC / GND needed</text>
+  <text x="108" y="306" text-anchor="middle" font-size="7.5" fill="#94a3b8">8 pins directly to GPIO</text>
+  <circle cx="216" cy="132" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="208" y="135.2" text-anchor="end" font-size="8.5" font-weight="700" fill="#e2e8f0" font-family="Consolas">C3</text>
+  <circle cx="216" cy="161" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="208" y="164.2" text-anchor="end" font-size="8.5" font-weight="700" fill="#e2e8f0" font-family="Consolas">C2</text>
+  <circle cx="216" cy="190" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="208" y="193.2" text-anchor="end" font-size="8.5" font-weight="700" fill="#e2e8f0" font-family="Consolas">C1</text>
+  <circle cx="216" cy="219" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="208" y="222.2" text-anchor="end" font-size="8.5" font-weight="700" fill="#e2e8f0" font-family="Consolas">R4</text>
+  <circle cx="216" cy="248" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="208" y="251.2" text-anchor="end" font-size="8.5" font-weight="700" fill="#e2e8f0" font-family="Consolas">R3</text>
+  <circle cx="216" cy="277" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="208" y="280.2" text-anchor="end" font-size="8.5" font-weight="700" fill="#e2e8f0" font-family="Consolas">R2</text>
+  <circle cx="216" cy="306" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="208" y="309.2" text-anchor="end" font-size="8.5" font-weight="700" fill="#e2e8f0" font-family="Consolas">R1</text>
+  <circle cx="216" cy="335" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="208" y="338.2" text-anchor="end" font-size="8.5" font-weight="700" fill="#e2e8f0" font-family="Consolas">C4</text>
+  <rect x="620" y="58" width="180" height="110" rx="7" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="722" y="73" text-anchor="middle" font-size="9" font-weight="700" fill="#dbeafe">0.96" OLED (SSD1306)</text>
+  <rect x="664" y="80" width="124" height="74" rx="3" fill="#020617" stroke="#93c5fd" stroke-width="1"/>
+  <rect x="665" y="81" width="122" height="16" fill="#facc15" fill-opacity="0.20"/>
+  <line x1="665" y1="97" x2="787" y2="97" stroke="#fde047" stroke-width="0.9"/>
+  <text x="726" y="92" text-anchor="middle" font-size="7.5" fill="#fde047" font-family="Consolas">PASSWORD SAFE</text>
+  <text x="726" y="118" text-anchor="middle" font-size="7.8" fill="#7dd3fc" font-family="Consolas">PASSWORD:</text>
+  <text x="726" y="133" text-anchor="middle" font-size="8.8" fill="#bae6fd" font-family="Consolas">59**</text>
+  <circle cx="620" cy="86" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="627" y="89.2" font-size="8.5" font-weight="700" fill="#ffffff" font-family="Consolas">SCL</text>
+  <circle cx="620" cy="107" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="627" y="110.2" font-size="8.5" font-weight="700" fill="#ffffff" font-family="Consolas">SDA</text>
+  <circle cx="620" cy="128" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="627" y="131.2" font-size="8.5" font-weight="700" fill="#ffffff" font-family="Consolas">GND</text>
+  <circle cx="620" cy="149" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="627" y="152.2" font-size="8.5" font-weight="700" fill="#ffffff" font-family="Consolas">VCC</text>
+  <rect x="638" y="186" width="140" height="68" rx="7" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="732" cy="220" r="22" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <circle cx="732" cy="220" r="5" fill="#94a3b8"/>
+  <text x="732" y="250" text-anchor="middle" font-size="8" font-weight="700" fill="#e2e8f0">Buzzer</text>
+  <circle cx="638" cy="208" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="646" y="211.5" text-anchor="start" font-size="10" font-weight="700" fill="#fde047" font-family="Consolas">+</text>
+  <circle cx="638" cy="232" r="3.4" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+  <text x="646" y="235.5" text-anchor="start" font-size="10" font-weight="700" fill="#fde047" font-family="Consolas">-</text>
+  <rect x="628" y="274" width="152" height="92" rx="7" fill="#0369a1" stroke="#0c4a6e" stroke-width="2"/>
+  <text x="704" y="289" text-anchor="middle" font-size="9" font-weight="700" fill="#e0f2fe">MG90S Servo (5V)</text>
+  <rect x="680" y="298" width="66" height="54" rx="4" fill="#0284c7" stroke="#bae6fd" stroke-width="1.2"/>
+  <circle cx="704" cy="325" r="12" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <rect x="702" y="320" width="32" height="10" rx="5" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <circle cx="628" cy="306" r="3.4" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+  <text x="636" y="309.2" text-anchor="start" font-size="8.5" font-weight="700" fill="#ffffff" font-family="Consolas">SIG</text>
+  <circle cx="628" cy="327" r="3.4" fill="#94a3b8" stroke="#0f172a" stroke-width="1"/>
+  <text x="636" y="330.2" text-anchor="start" font-size="8.5" font-weight="700" fill="#ffffff" font-family="Consolas">GND</text>
+  <circle cx="628" cy="348" r="3.4" fill="#f87171" stroke="#0f172a" stroke-width="1"/>
+  <text x="636" y="351.2" text-anchor="start" font-size="8.5" font-weight="700" fill="#ffffff" font-family="Consolas">5V</text>
+  <polyline points="216,132 298,132 298,181 335,181" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="216,161 286,161 286,200 335,200" fill="none" stroke="#0284c7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="216,190 274,190 274,219 335,219" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="216,219 262,219 262,238 335,238" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="216,248 250,248 250,257 335,257" fill="none" stroke="#65a30d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="216,277 238,277 238,276 335,276" fill="none" stroke="#ca8a04" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="216,306 226,306 226,314 335,314" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="216,335 226,335 226,392 508,392 508,257 485,257" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="485,105 550,105 550,86 620,86" fill="none" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="485,162 562,162 562,107 620,107" fill="none" stroke="#d97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="485,181 538,181 538,208 638,208" fill="none" stroke="#db2777" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="485,200 524,200 524,306 628,306" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="485,333 586,333 586,128 620,128" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="586,232 638,232" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="586,327 628,327" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="485,352 598,352 598,149 620,149" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="628,348 608,348 608,405 308,405 308,352 335,352" fill="none" stroke="#b91c1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="30" y1="427" x2="48" y2="427" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+  <text x="54" y="430" font-size="9" fill="#334155">3.3V (OLED)</text>
+  <line x1="138" y1="427" x2="156" y2="427" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="162" y="430" font-size="9" fill="#334155">VIN 5V (Servo)</text>
+  <line x1="264" y1="427" x2="282" y2="427" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+  <text x="288" y="430" font-size="9" fill="#334155">GND</text>
+  <line x1="324" y1="427" x2="342" y2="427" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>
+  <text x="348" y="430" font-size="9" fill="#334155">Keypad R1-R4</text>
+  <line x1="438" y1="427" x2="456" y2="427" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <text x="462" y="430" font-size="9" fill="#334155">Keypad C1-C4</text>
+  <line x1="552" y1="427" x2="570" y2="427" stroke="#db2777" stroke-width="3" stroke-linecap="round"/>
+  <text x="576" y="430" font-size="9" fill="#334155">Buzzer (D19)</text>
+  <line x1="666" y1="427" x2="684" y2="427" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+  <text x="690" y="430" font-size="9" fill="#334155">Servo (D18)</text>
+</svg>
